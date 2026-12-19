@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body{
+    font-family: Quantico;
+}
+
+h1{
+    text-align: center;
+    background-color: #556B2F;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+table{
+    border: 1px solid #000000;
+    width: 500px;
+    height: 300px;
+    padding: 12px;
+    margin: auto;
+    background-color: #8FA31E;
+    box-shadow: 5px 5px 5px #EFF5D2;
+}
+
+th, td {
+    border: 1px solid #000000;
+    text-align: center;
+    background-color: #C6D870;
+}
+
+th {
+    text-align: center;
+}

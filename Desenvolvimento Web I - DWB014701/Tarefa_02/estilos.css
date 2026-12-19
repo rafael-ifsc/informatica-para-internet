@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    font-family: 'Quantico', sans-serif;
+}
+.menu {
+    margin: auto;
+    padding: 30px;
+    background-color: #84d899;
+    border: 1px solid #dd1a1a;
+}
+h1 {
+    text-align: center;
+    color: #03491c;
+    padding-bottom: 10px;
+}
+button {
+    background-color: #1a6e38;
+    color: white;
+    padding: 9px;
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+}

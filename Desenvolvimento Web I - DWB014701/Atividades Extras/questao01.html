@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos</title>
+</head>
+<body>
+    <h1>Formulário de Cadastro de Produto</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Dados do Produto</legend>
+
+            <p>
+                <label for="lote">Lote do Produto:</label><br>
+                <input type="text" id="lote" name="lote_produto">
+            </p>
+            <p>
+                <label for="quantidade">Quantidade em Estoque:</label><br>
+                <input type="number" id="quantidade" name="quantidade_estoque" step="1">
+            </p>
+            <p>
+                <label for="preco">Preço de Venda (R$):</label><br>
+                <input type="number" id="preco" name="preco_venda" step="0.01" min="0">
+            </p>
+            <p>
+                <label for="validade">Data de Validade:</label><br>
+                <input type="date" id="validade" name="data_validade">
+            </p>
+            <p>
+                <label>Classificação do Produto:</label><br>
+                <input type="radio" id="perecivel" name="classificacao" value="perecivel">
+                <label for="perecivel">Produto Perecível</label><br>
+                <input type="radio" id="nao_perecivel" name="classificacao" value="nao_perecivel">
+                <label for="nao_perecivel">Produto Não Perecível</label>
+            </p>
+            <p>
+                <label for="descricao">Descrição Detalhada do Produto:</label><br>
+                <textarea id="descricao" name="descricao_produto" rows="5" cols="40"></textarea>
+            </p>
+        </fieldset>
+
+        <br>
+        <button type="submit">Cadastrar Produto</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* Estilos gerais para a página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1 {
+    text-align: center; /* Alinha o texto do cabeçalho h1 na horizontal  */
+    color: #2c3e50;
+}
+
+/* Estilo principal */
+table {
+    width: 80%; /* Define uma largura para a tabela */
+    margin: 30px auto; /* Centraliza a tabela na página e adiciona margem no topo/embaixo */
+    border-collapse: collapse; /* Remove o espaço entre as bordas das células */
+    box-shadow: 0 4px 8px rgba(28, 99, 11, 0.1); /* Adiciona uma sombra sutil, como visto na formatação de formulários  */
+    background-color: white; /* Cor de fundo para a tabela */
+}
+
+/* cabeçalho e dados */
+th, td {
+    border: 1px solid #000000; /* Define uma borda ao redor de cada célula [cite: 1258] */
+    padding: 12px; /* Adiciona um espaçamento interno para o conteúdo não ficar colado na borda */
+    text-align: center; /* Centraliza o texto dentro das células de dados  */
+}
+
+/* cabeçalho (th) */
+th {
+    background-color: #0e6d26; /* Define uma cor de fundo para as células de cabeçalho [cite: 1263] */
+    color: rgb(255, 255, 255); /* Muda a cor da fonte do cabeçalho para branco [cite: 1265] */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+/* Efeito "zebra" para as linhas */
+tr:nth-child(odd) {
+    background-color: #97eba9; /* Cor de fundo para as linhas pares */
+}
