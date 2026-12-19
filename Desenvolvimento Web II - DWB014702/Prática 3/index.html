@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática 3 - Cadastro de Produtos</title>
+</head>
+<body>
+    <h1>Cadastrar Novo Produto</h1>
+
+    <form action="processa.php" method="POST">
+        <label for="codigo">Código do Produto (Apenas números):</label><br>
+        <input type="number" id="codigo" name="codigo" required><br><br>
+
+        <label for="nome">Nome do Produto:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="preco">Preço de Venda (R$):</label><br>
+        <input type="number" id="preco" name="preco" step="0.01" min="0" required><br><br>
+
+        <button type="submit">Salvar no Banco de Dados</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática 2 - Formulário de Desconto</title>
+</head>
+<body>
+    <h1>Cálculo de Desconto à Vista</h1>
+
+    <form action="processa.php" method="POST">
+        <label for="produto">Nome do Produto:</label><br>
+        <input type="text" id="produto" name="produto" required><br><br>
+
+        <label for="preco">Preço de Venda (R$):</label><br>
+        <input type="number" id="preco" name="preco" step="0.01" min="0" required><br><br>
+
+        <label for="desconto">Taxa de Desconto (%):</label><br>
+        <input type="number" id="desconto" name="desconto" step="0.1" min="0" max="100" required><br><br>
+
+        <button type="submit">Calcular Preço Final</button>
+    </form>
+</body>
+</html>
